@@ -539,7 +539,7 @@
   </a>
 
   <div class="duo">
-    <a class="ch wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20Team%20Eagle%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+    <a class="ch wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.2-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>
       <b>WhatsApp</b><small>Direct Support</small>
     </a>
@@ -730,7 +730,7 @@
     <div class="who">DIGITAL MP KASHYAP</div>
     <div class="num-line">WhatsApp: +91 96345 78053</div>
     <div class="row">
-      <a class="btn btn-wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20Team%20Eagle%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+      <a class="btn btn-wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
         Chat on WhatsApp
       </a>
@@ -772,7 +772,7 @@
 <div class="toast" id="toast">Link copied ✓</div>
 
 <div class="mbar" id="mbar">
-  <a class="w" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20Team%20Eagle%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+  <a class="w" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>WhatsApp
   </a>
   <a class="t" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
@@ -815,11 +815,22 @@
   const sheet = document.getElementById('sheet'), steps = document.getElementById('sheetSteps');
   const isStandalone = matchMedia('(display-mode: standalone)').matches || navigator.standalone;
   if (isStandalone) navEl.classList.add('installed');
-  let deferredPrompt = null;
-  addEventListener('beforeinstallprompt', e => { e.preventDefault(); deferredPrompt = e; });
+  let deferredPrompt = null, promptWaiters = [];
+  addEventListener('beforeinstallprompt', e => {
+    e.preventDefault(); deferredPrompt = e;
+    promptWaiters.forEach(f => f(e)); promptWaiters = [];
+  });
+  // wait a little for the browser's install event if the button was tapped very early
+  const waitForPrompt = ms => deferredPrompt ? Promise.resolve(deferredPrompt)
+    : new Promise(res => { promptWaiters.push(res); setTimeout(() => res(deferredPrompt), ms); });
   addEventListener('appinstalled', () => { navEl.classList.add('installed'); deferredPrompt = null; });
   function openSheet() {
     const ua = navigator.userAgent;
+    const inApp = /FBAN|FBAV|Instagram|WhatsApp|Line\/|Telegram|; wv\)/i.test(ua);
+    if (inApp) {
+      steps.innerHTML = '<li><span>ऊपर <b>⋮ menu</b> दबाएं</span></li><li><span><b>Open in Chrome</b> / <b>Open in browser</b> चुनें</span></li><li><span>वहाँ <b>Install</b> बटन दबाएं — एक क्लिक में install ✅</span></li>';
+      sheet.classList.add('on'); sheet.setAttribute('aria-hidden', 'false'); return;
+    }
     const ios = /iphone|ipad|ipod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
     steps.innerHTML = ios
       ? '<li><span>Safari में नीचे <b>Share</b> बटन (⬆️) दबाएं</span></li><li><span>नीचे स्क्रॉल करके <b>Add to Home Screen</b> चुनें</span></li><li><span>ऊपर <b>Add</b> दबाएं — हो गया! ✅</span></li>'
@@ -828,6 +839,8 @@
   }
   function closeSheet() { sheet.classList.remove('on'); sheet.setAttribute('aria-hidden', 'true'); }
   installBtn.addEventListener('click', async () => {
+    const label = installBtn.querySelector('span'), old = label.textContent;
+    if (!deferredPrompt) { label.textContent = '...'; await waitForPrompt(2500); label.textContent = old; }
     if (deferredPrompt) {
       deferredPrompt.prompt();
       const { outcome } = await deferredPrompt.userChoice;
