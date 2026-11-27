@@ -374,6 +374,26 @@
   .tg-chip:hover{background:rgba(42,171,238,.2);transform:translateY(-2px)}
   .tg-chip svg{width:16px;height:16px;color:#2aabee}
   @media (max-width:720px){.btn-tg-dm{font-size:14.5px}}
+  /* hover + tap colour change */
+  .btn-tg-dm{transition:background .25s,color .25s,border-color .25s,box-shadow .25s,transform .15s}
+  .btn-tg-dm:hover,.btn-tg-dm:focus-visible{background:#2aabee;color:#04182a;border-color:#8fd8ff;box-shadow:0 0 0 4px rgba(42,171,238,.18),0 10px 30px rgba(42,171,238,.45)}
+  .btn-tg-dm:hover svg,.btn-tg-dm:focus-visible svg{color:#04182a}
+  .btn-tg-dm:active{background:#1786c4;color:#fff;border-color:#2aabee;transform:scale(.96);box-shadow:0 0 0 6px rgba(42,171,238,.25),0 0 30px rgba(42,171,238,.6)}
+  .btn-tg-dm:active svg{color:#fff}
+  .tg-chip{transition:background .25s,color .25s,transform .15s,box-shadow .25s}
+  .tg-chip:hover{background:#2aabee;color:#04182a;box-shadow:0 0 22px rgba(42,171,238,.5)}
+  .tg-chip:hover svg{color:#04182a}
+  .tg-chip:active{background:#1786c4;color:#fff;transform:scale(.95)}
+  .tg-chip:active svg{color:#fff}
+  .tg-handle{transition:color .2s}
+  .tg-handle:hover,.tg-handle:active{color:#fff;border-bottom-style:solid}
+  /* tap feedback on the solid buttons too */
+  .btn-wa,.btn-tg{transition:filter .2s,transform .15s,box-shadow .25s}
+  .btn-wa:active{background:#1da851;color:#fff;transform:scale(.96);box-shadow:0 0 0 6px rgba(37,211,102,.25)}
+  .btn-tg:active{background:#1786c4;color:#fff;transform:scale(.96);box-shadow:0 0 0 6px rgba(42,171,238,.25)}
+  .btn-gold:active{filter:brightness(1.15);transform:scale(.96)}
+  .mbar a{transition:transform .15s,filter .2s}
+  .mbar a:active{transform:scale(.95);filter:brightness(.85)}
 
   /* verified badge */
   .verified{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1a1205;background:var(--grad);padding:4px 10px;border-radius:99px;margin-bottom:10px}
@@ -809,6 +829,8 @@
 
 <script>
   document.getElementById('yr').textContent = new Date().getFullYear();
+  // lets :active tap colours show on iPhone
+  document.addEventListener('touchstart', () => {}, { passive: true });
   // show bottom bar after the hero buttons scroll out of view
   const bar = document.getElementById('mbar');
   const heroBtns = document.querySelector('.duo');
