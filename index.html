@@ -16,7 +16,17 @@
 <meta name="apple-mobile-web-app-title" content="Team Eagle">
 <meta property="og:title" content="THE TEAM EAGLE – Digital MP Kashyap">
 <meta property="og:description" content="Sahi jaankari, guidance aur community support.">
-<meta property="og:image" content="img/logo-600.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://the-team-eagle.vercel.app/">
+<link rel="canonical" href="https://the-team-eagle.vercel.app/">
+<meta property="og:site_name" content="THE TEAM EAGLE">
+<meta property="og:image" content="https://the-team-eagle.vercel.app/img/logo-600.jpg">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta property="og:image:alt" content="THE TEAM EAGLE logo">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="THE TEAM EAGLE – Digital MP Kashyap">
+<meta name="twitter:image" content="https://the-team-eagle.vercel.app/img/logo-600.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;800&family=Poppins:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;600&display=swap" rel="stylesheet">
@@ -802,9 +812,23 @@
 
   // share
   const toast = document.getElementById('toast');
+  // load the logo early so it can be attached instantly when sharing
+  let logoFile = null;
+  fetch('img/logo-600.jpg').then(r => r.blob())
+    .then(b => { logoFile = new File([b], 'the-team-eagle.jpg', { type: 'image/jpeg' }); }).catch(() => {});
   document.getElementById('share').addEventListener('click', async () => {
-    const data = { title: 'THE TEAM EAGLE', text: 'THE TEAM EAGLE – Digital MP Kashyap ki community se judein', url: location.href };
-    if (navigator.share) { try { await navigator.share(data); } catch (e) {} return; }
+    const url = location.href.split('#')[0];
+    const text = 'THE TEAM EAGLE – Digital MP Kashyap\nसही जानकारी • बेहतर मार्गदर्शन • मज़बूत टीम सपोर्ट\n👉 ' + url;
+    const data = { title: 'THE TEAM EAGLE', text, url };
+    if (navigator.share) {
+      // share logo + text + link together where the phone supports it
+      if (logoFile && navigator.canShare && navigator.canShare({ files: [logoFile] })) {
+        try { await navigator.share({ files: [logoFile], title: data.title, text }); return; }
+        catch (e) { if (e.name === 'AbortError') return; }
+      }
+      try { await navigator.share(data); } catch (e) {}
+      return;
+    }
     try { await navigator.clipboard.writeText(location.href); } catch (e) {}
     toast.classList.add('on'); setTimeout(() => toast.classList.remove('on'), 1800);
   });
