@@ -301,6 +301,28 @@
   .guide .pic .disc{inset:4%;animation:none}
   .guide .pic .disc img{width:86%;height:86%;object-fit:contain;-webkit-mask:radial-gradient(circle closest-side,#000 86%,transparent 100%);mask:radial-gradient(circle closest-side,#000 86%,transparent 100%)}
 
+  /* ===== SERVICES ===== */
+  .svc-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .svc{padding-top:26px}
+  .svc .free{position:absolute;top:12px;right:12px;font-size:10.5px;font-weight:800;letter-spacing:1.5px;color:#04210f;
+    background:linear-gradient(135deg,#7dffb0,#25d366);padding:4px 9px;border-radius:99px;box-shadow:0 0 14px rgba(37,211,102,.45)}
+  .svc h4{letter-spacing:.3px}
+  .svc-grid .svc:nth-child(2){animation-delay:-.7s}.svc-grid .svc:nth-child(3){animation-delay:-1.4s}
+  .svc-grid .svc:nth-child(4){animation-delay:-2.1s}.svc-grid .svc:nth-child(5){animation-delay:-2.8s}
+  .svc-grid .svc:nth-child(6){animation-delay:-3.5s}.svc-grid .svc:nth-child(7){animation-delay:-4.2s}.svc-grid .svc:nth-child(8){animation-delay:-4.6s}
+  @media (max-width:899px){.svc-grid{grid-template-columns:repeat(2,1fr);gap:12px}}
+  @media (max-width:720px){.svc{padding:22px 14px 16px}.svc .free{top:10px;right:10px;font-size:9.5px;padding:3px 8px}}
+
+  /* ===== THANK YOU ===== */
+  .thanks{max-width:560px;margin:0 auto 28px;padding:24px 18px;border-radius:20px;
+    background:radial-gradient(120% 100% at 50% 0%,rgba(227,181,74,.12),transparent 70%);border:1px solid rgba(227,181,74,.25)}
+  .thanks .heart{font-size:30px;color:#ff4d6d;filter:drop-shadow(0 0 12px rgba(255,77,109,.7));animation:beat 1.4s ease-in-out infinite;line-height:1;margin-bottom:8px}
+  @keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.25)}30%{transform:scale(1)}45%{transform:scale(1.15)}}
+  .thanks .t1{font-size:clamp(17px,4.4vw,22px);font-weight:700;line-height:1.3}
+  .thanks .t2{color:var(--text);margin-top:4px;font-size:15px}
+  .thanks .t3{color:var(--muted);margin-top:8px;font-size:13px;letter-spacing:.5px}
+  .thanks .t3 b{color:var(--gold2)}
+
   /* verified badge */
   .verified{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1a1205;background:var(--grad);padding:4px 10px;border-radius:99px;margin-bottom:10px}
   .verified svg{width:14px;height:14px}
@@ -500,8 +522,8 @@
 
 <div class="ticker" aria-hidden="true">
   <div>
-    <span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
-    <span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
+    <span>Free Ads Setup</span><span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
+    <span>Free Ads Setup</span><span>Right Information</span><span>Honest Guidance</span><span>Strong Community</span><span>Hindi Support</span><span>Daily Updates</span><span>Team Eagle</span>
   </div>
 </div>
 
@@ -530,6 +552,64 @@
       <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
       <h4>Honest Guidance</h4><p>कोई झूठे वादे नहीं — सिर्फ़ सही और साफ़ जानकारी।</p>
     </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section class="wrap" id="services">
+  <div class="head reveal">
+    <span class="label">100% Free</span>
+    <h3 class="gold">Our Services</h3>
+    <p>सब कुछ <b class="gold">100% FREE</b> — The Team Eagle की तरफ़ से</p>
+  </div>
+  <div class="svc-grid">
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15c0-4 2-8 4.5-8S12 12 12 12s2-5 4.5-5S21 11 21 15c0 2-1 3-2.5 3S15 15 12 12c-3 3-4.5 6-6.5 6S3 17 3 15z"/></svg></div>
+      <h4>META AD SETUP</h4><p>Facebook &amp; Instagram ads का पूरा setup — बिल्कुल फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.2c0-.7-.1-1.3-.2-1.9H12v3.6h5.1a4.4 4.4 0 0 1-1.9 2.9v2.4h3.1c1.7-1.6 2.7-4 2.7-7z"/><path d="M12 21c2.6 0 4.7-.9 6.3-2.3l-3.1-2.4c-.9.6-1.9.9-3.2.9-2.5 0-4.6-1.7-5.3-3.9H3.5v2.5A9 9 0 0 0 12 21z"/><path d="M6.7 13.3a5.4 5.4 0 0 1 0-3.4V7.4H3.5a9 9 0 0 0 0 8.1z"/><path d="M12 6.6c1.4 0 2.6.5 3.6 1.4l2.7-2.7A9 9 0 0 0 3.5 7.4l3.2 2.5C7.4 7.9 9.5 6.6 12 6.6z"/></svg></div>
+      <h4>GOOGLE ADS SETUP</h4><p>Google Search &amp; YouTube ads setup में पूरी मदद।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.5 4.5 2.8 11.7c-1 .4-1 1.1-.2 1.4l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.5l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.2-1.7z"/><path d="m7.3 14.6 10.6-6.7"/></svg></div>
+      <h4>TELEGRAM ADS</h4><p>Telegram channel promotion &amp; ads setup फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.4z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1.2-1.4-2-.9-.8.8a4 4 0 0 1-2.4-2.4l.8-.8-.9-2z"/></svg></div>
+      <h4>WHATSAPP ADS</h4><p>Click-to-WhatsApp ads से सीधे chat leads पाएं।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.4-.6-.6-2.4z"/></svg></div>
+      <h4>TOOLS FREE</h4><p>काम आसान बनाने वाले ज़रूरी digital tools फ़्री।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg></div>
+      <h4>TRAINING FREE</h4><p>Step-by-step training, आसान हिंदी में।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m15.5 8.5-2 5-5 2 2-5z"/></svg></div>
+      <h4>GUIDANCE FREE</h4><p>हर कदम पर 1-on-1 मार्गदर्शन और सपोर्ट।</p>
+    </div>
+    <div class="feat svc reveal">
+      <span class="free">FREE</span>
+      <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg></div>
+      <h4>LEADS FREE</h4><p>आपके काम के लिए quality leads — बिल्कुल फ़्री।</p>
+    </div>
+  </div>
+  <div style="text-align:center;margin-top:26px" class="reveal">
+    <a class="btn btn-gold" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20free%20services%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
+      Get Free Service
+    </a>
   </div>
 </section>
 
@@ -628,6 +708,12 @@
 </section>
 
 <footer>
+  <div class="thanks reveal">
+    <div class="heart">❤</div>
+    <p class="t1 gold">Thank you from the bottom of our heart</p>
+    <p class="t2">दिल से धन्यवाद 🙏</p>
+    <p class="t3">— <b>THE TEAM EAGLE</b> &amp; <b>DIGITAL MP KASHYAP</b></p>
+  </div>
   <div class="serif gold" style="font-size:16px;margin-bottom:6px">THE TEAM EAGLE</div>
   © <span id="yr">2026</span> THE TEAM EAGLE · Digital MP Kashyap · All Rights Reserved
 </footer>
