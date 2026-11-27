@@ -363,6 +363,18 @@
   .sheet-box li b{color:var(--gold2)}
   .sheet-x{position:absolute;top:10px;right:12px;background:none;border:none;color:var(--muted);font-size:26px;cursor:pointer;line-height:1}
 
+  /* ===== PERSONAL TELEGRAM ===== */
+  .tg-handle{color:#55c6ff;font-weight:600;border-bottom:1px dashed rgba(85,198,255,.5)}
+  .contact .num-line{line-height:1.9}
+  .btn-tg-dm{color:#bfe9ff;background:rgba(42,171,238,.08);border:1.5px solid rgba(42,171,238,.6);box-shadow:0 0 18px rgba(42,171,238,.2)}
+  .btn-tg-dm:hover{transform:translateY(-2px);background:rgba(42,171,238,.16)}
+  .btn-tg-dm svg{color:#2aabee}
+  .tg-chip{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:9px 16px;border-radius:99px;font-weight:600;font-size:13.5px;
+    color:#bfe9ff;background:rgba(42,171,238,.1);border:1px solid rgba(42,171,238,.45);box-shadow:0 0 16px rgba(42,171,238,.18);transition:.2s}
+  .tg-chip:hover{background:rgba(42,171,238,.2);transform:translateY(-2px)}
+  .tg-chip svg{width:16px;height:16px;color:#2aabee}
+  @media (max-width:720px){.btn-tg-dm{font-size:14.5px}}
+
   /* verified badge */
   .verified{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1a1205;background:var(--grad);padding:4px 10px;border-radius:99px;margin-bottom:10px}
   .verified svg{width:14px;height:14px}
@@ -688,6 +700,7 @@
       <p>THE TEAM EAGLE के साथ हमारा उद्देश्य है — सही जानकारी, ईमानदार मार्गदर्शन और एक मज़बूत कम्युनिटी सपोर्ट देना।</p>
       <p>हर सदस्य को समय पर जवाब और साफ़ जानकारी मिले, यही हमारी प्राथमिकता है।</p>
       <div class="tags"><span>Digital Guidance</span><span>Community Builder</span><span>Hindi Support</span></div>
+      <a class="tg-chip" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>@DIGITAL_MP_KASHYAP</a>
     </div>
   </div>
 </section>
@@ -738,7 +751,7 @@
   <div class="contact reveal">
     <h3 class="gold">Connect With Us</h3>
     <div class="who">DIGITAL MP KASHYAP</div>
-    <div class="num-line">WhatsApp: +91 96345 78053</div>
+    <div class="num-line">WhatsApp: +91 96345 78053<br>Telegram: <a class="tg-handle" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener">@DIGITAL_MP_KASHYAP</a></div>
     <div class="row">
       <a class="btn btn-wa" href="https://wa.me/919634578053?text=Hello%20Digital%20MP%20Kashyap%2C%20mujhe%20work%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.5 12.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3z"/></svg>
@@ -746,7 +759,11 @@
       </a>
       <a class="btn btn-tg" href="https://t.me/+cOr6XJhByYVmODg1" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
-        Join Telegram
+        Join Telegram Channel
+      </a>
+      <a class="btn btn-tg-dm" href="https://t.me/DIGITAL_MP_KASHYAP" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2l-11 6.9-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+        Message on Telegram
       </a>
     </div>
     <button class="share" id="share" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>Share this page</button>
