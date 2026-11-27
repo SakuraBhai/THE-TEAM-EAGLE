@@ -281,6 +281,26 @@
   /* nav shadow */
   nav{box-shadow:0 10px 30px -10px rgba(0,0,0,.8)}
 
+  /* ===== LOGO IN A GOLD CIRCLE ===== */
+  .disc{position:absolute;inset:7%;border-radius:50%;border:5px solid transparent;display:grid;place-items:center;overflow:hidden;
+    background:
+      radial-gradient(circle at 50% 32%,#221b0b 0%,#0a0908 55%,#050506 75%) padding-box,
+      conic-gradient(from 210deg,#8a6116,#f7d98b,#fff3c4,#e3b54a,#8a6116,#e3b54a,#fff3c4,#f7d98b,#8a6116) border-box;
+    box-shadow:0 0 0 2px #0b0b0c,0 0 0 3.5px rgba(227,181,74,.55),0 24px 60px rgba(0,0,0,.75),0 0 46px rgba(227,181,74,.35),
+               inset 0 0 0 1px rgba(255,243,196,.25),inset 0 -18px 40px rgba(0,0,0,.65),inset 0 10px 30px rgba(247,217,139,.08);
+    animation:float 6s ease-in-out infinite}
+  .disc::after{content:"";position:absolute;inset:4%;border-radius:50%;border:1px solid rgba(247,217,139,.22);pointer-events:none}
+  .disc::before{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;z-index:2;
+    background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 35%)}
+  .emblem .disc img{position:static;width:86%;height:86%;object-fit:contain;animation:none;
+    -webkit-mask:radial-gradient(circle closest-side,#000 86%,transparent 100%);mask:radial-gradient(circle closest-side,#000 86%,transparent 100%)}
+  /* header logo round */
+  .brand img{border-radius:50%!important;box-shadow:0 0 0 1.5px #e3b54a,0 0 0 3px #0b0b0c,0 0 0 4px rgba(227,181,74,.4),0 0 14px rgba(227,181,74,.35)!important}
+  /* guide section logo round */
+  .guide .pic{border-radius:50%!important;border:none!important;background:none!important;overflow:visible!important;position:relative}
+  .guide .pic .disc{inset:4%;animation:none}
+  .guide .pic .disc img{width:86%;height:86%;object-fit:contain;-webkit-mask:radial-gradient(circle closest-side,#000 86%,transparent 100%);mask:radial-gradient(circle closest-side,#000 86%,transparent 100%)}
+
   /* verified badge */
   .verified{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;color:#1a1205;background:var(--grad);padding:4px 10px;border-radius:99px;margin-bottom:10px}
   .verified svg{width:14px;height:14px}
@@ -445,7 +465,7 @@
 
   <div class="emblem">
     <div class="ring"></div>
-    <img src="img/logo-600.jpg" alt="THE TEAM EAGLE – Official Channel" width="380" height="380" fetchpriority="high">
+    <div class="disc"><img src="img/logo-600.jpg" alt="THE TEAM EAGLE – Official Channel" width="380" height="380" fetchpriority="high"></div>
   </div>
 
   <div class="namecard">
@@ -534,7 +554,7 @@
   <div class="head reveal"><span class="label">Leadership</span>
     <h3 class="gold">Meet Your Team Guide</h3></div>
   <div class="guide reveal">
-    <div class="pic"><img src="img/logo-600.jpg" alt="Digital MP Kashyap – The Team Eagle" loading="lazy"></div>
+    <div class="pic"><div class="disc"><img src="img/logo-600.jpg" alt="Digital MP Kashyap – The Team Eagle" loading="lazy"></div></div>
     <div>
       <span class="verified"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Official Team Guide</span>
       <h4 class="gold">DIGITAL MP KASHYAP</h4>
